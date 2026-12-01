@@ -1,0 +1,200 @@
+{
+  "jobs": [
+    {
+      "id": "job-01-backend-python",
+      "title": "Backend Software Engineer (Python)",
+      "company": "Northwind Harbor Cloud (Fictional)",
+      "experience_level": "Mid-Level",
+      "description": "Design and maintain scalable RESTful microservices and internal APIs for our fictional cloud telemetry platform. You will build data-validation layers, optimize PostgreSQL queries, write automated integration tests, and collaborate closely with frontend and DevOps engineers to ship reliable releases.",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "REST APIs",
+        "Docker",
+        "Automated Testing"
+      ],
+      "preferred_skills": [
+        "Redis",
+        "Kubernetes",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "job-02-frontend-react",
+      "title": "Frontend Engineer (React & TypeScript)",
+      "company": "Sunbridge EdTech (Fictional)",
+      "experience_level": "Mid-Level",
+      "description": "Build accessible, responsive learning dashboards and interactive assessment tools for students and instructors. You will architect reusable TypeScript component libraries, manage client-side state cleanly, optimize bundle performance, and partner with product designers on crisp UI workflows.",
+      "required_skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "REST APIs"
+      ],
+      "preferred_skills": [
+        "Next.js",
+        "Playwright",
+        "Accessibility (WCAG)"
+      ]
+    },
+    {
+      "id": "job-03-data-analyst",
+      "title": "Product Data Analyst",
+      "company": "Bramblegate Commerce (Fictional)",
+      "experience_level": "Entry-Level",
+      "description": "Turn customer checkout and browsing telemetry into clear recommendations for our fictional e-commerce product team. You will write SQL queries across warehouse tables, build executive dashboards, run A/B experiment readouts, and communicate trends to non-technical stakeholders.",
+      "required_skills": [
+        "SQL",
+        "Python",
+        "Data Visualization",
+        "A/B Testing",
+        "Excel"
+      ],
+      "preferred_skills": [
+        "Tableau",
+        "dbt",
+        "Looker"
+      ]
+    },
+    {
+      "id": "job-04-data-engineer",
+      "title": "Senior Data Platform Engineer",
+      "company": "Alderbrook Dataworks (Fictional)",
+      "experience_level": "Senior",
+      "description": "Architect reliable batch and streaming ETL pipelines powering enterprise analytics for our fictional B2B data platform. You will model warehouse schemas, enforce data-quality SLAs, tune distributed compute jobs, and mentor junior engineers on pipeline observability.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Apache Spark",
+        "Airflow",
+        "Data Modeling",
+        "AWS"
+      ],
+      "preferred_skills": [
+        "Kafka",
+        "Terraform",
+        "Snowflake"
+      ]
+    },
+    {
+      "id": "job-05-product-designer",
+      "title": "Senior Product Designer (UI/UX)",
+      "company": "Copperfinch Design Studio (Fictional)",
+      "experience_level": "Senior",
+      "description": "Lead end-to-end product design from discovery research and user flows through high-fidelity prototypes and design-system governance. You will conduct moderated usability interviews, simplify complex B2B workflows, and collaborate closely with engineering leads during implementation.",
+      "required_skills": [
+        "Figma",
+        "User Research",
+        "Wireframing",
+        "Prototyping",
+        "Design Systems",
+        "Usability Testing"
+      ],
+      "preferred_skills": [
+        "HTML",
+        "CSS",
+        "Accessibility (WCAG)"
+      ]
+    },
+    {
+      "id": "job-06-growth-marketing",
+      "title": "Digital & Growth Marketing Specialist",
+      "company": "Clearwater Civic Tech (Fictional)",
+      "experience_level": "Mid-Level",
+      "description": "Plan and optimize multi-channel acquisition campaigns for our fictional municipal engagement SaaS platform. You will manage paid search and social budgets, improve organic search rankings, design landing-page conversion tests, and report weekly funnel attribution metrics.",
+      "required_skills": [
+        "SEO",
+        "Google Analytics",
+        "Paid Search (SEM)",
+        "Campaign Management",
+        "Conversion Rate Optimization"
+      ],
+      "preferred_skills": [
+        "HubSpot",
+        "Email Marketing",
+        "SQL"
+      ]
+    },
+    {
+      "id": "job-07-content-marketing",
+      "title": "Content Marketing Manager",
+      "company": "Loomstone Media Group (Fictional)",
+      "experience_level": "Mid-Level",
+      "description": "Own our editorial calendar, long-form technical guides, customer case studies, and product launch messaging. You will interview subject-matter experts, craft clear brand-aligned narratives, optimize articles for search intent, and measure content-assisted pipeline impact.",
+      "required_skills": [
+        "Content Strategy",
+        "Copywriting",
+        "SEO",
+        "Editorial Planning",
+        "Brand Messaging"
+      ],
+      "preferred_skills": [
+        "Video Scripting",
+        "Google Analytics",
+        "Social Media Marketing"
+      ]
+    },
+    {
+      "id": "job-08-product-manager",
+      "title": "Technical Product Manager",
+      "company": "Bluecrest MedTech (Fictional)",
+      "experience_level": "Senior",
+      "description": "Define product strategy and quarterly roadmaps for our fictional clinical scheduling and care-coordination software. You will gather clinician feedback, write crisp product requirement documents, prioritize backlog tradeoffs with engineering, and track post-launch adoption metrics.",
+      "required_skills": [
+        "Product Strategy",
+        "Roadmapping",
+        "Agile",
+        "User Stories",
+        "Stakeholder Management",
+        "Data Analysis"
+      ],
+      "preferred_skills": [
+        "SQL",
+        "Healthcare Domain",
+        "Figma"
+      ]
+    },
+    {
+      "id": "job-09-cloud-security",
+      "title": "Cloud Security & DevOps Engineer",
+      "company": "Redlantern Security Labs (Fictional)",
+      "experience_level": "Senior",
+      "description": "Harden cloud infrastructure, automate secure CI/CD pipelines, and manage vulnerability scanning across containerized workloads. You will author infrastructure-as-code modules, enforce least-privilege IAM policies, and lead incident-readiness tabletop exercises.",
+      "required_skills": [
+        "AWS",
+        "Terraform",
+        "Kubernetes",
+        "Linux",
+        "CI/CD",
+        "IAM Security"
+      ],
+      "preferred_skills": [
+        "Python",
+        "Prometheus",
+        "SOC 2 Compliance"
+      ]
+    },
+    {
+      "id": "job-10-people-operations",
+      "title": "People Operations & Talent Coordinator",
+      "company": "Quarryline Logistics (Fictional)",
+      "experience_level": "Entry-Level",
+      "description": "Support full-cycle recruiting coordination, new-hire onboarding, and HR operations across distributed warehouse and corporate teams. You will schedule candidate interviews, maintain applicant tracking records accurately, prepare onboarding materials, and assist with employee engagement surveys.",
+      "required_skills": [
+        "Recruiting Coordination",
+        "Applicant Tracking Systems",
+        "Onboarding",
+        "Written Communication",
+        "HR Operations"
+      ],
+      "preferred_skills": [
+        "Excel",
+        "Employer Branding",
+        "Policy Documentation"
+      ]
+    }
+  ]
+}
