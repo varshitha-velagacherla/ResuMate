@@ -1,4 +1,4 @@
-# ResuMate — AI Resume Screening & Job Recommendation (Version 1)
+# ResuMate — AI Resume Screening & Job Recommendation 
 
 A two-sided AI resume screening and job recommendation web application with a separated **FastAPI** backend and **Streamlit** frontend.
 
